@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@chatscope/chat-ui-kit-react": "github:chatscope/chat-ui-kit-react",
+    "@fortawesome/fontawesome-free": "^6.4.2",
+    "bootstrap-icons": "^1.10.5",
+    "it": "^1.1.1"
+  }
+}
